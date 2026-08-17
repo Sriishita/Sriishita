@@ -93,8 +93,8 @@ The project explores image classification using deep learning and neural network
 
 I'm always interested in connecting with people who are passionate about **technology, AI/ML, research, and building innovative projects**.
 
-📌 **LinkedIn:** [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
-📧 **Email:** [Your Email](mailto:YOUR_EMAIL)
+📌 **LinkedIn:** [Ishita Pitta](https://in.linkedin.com/in/ishitapitta)
+📧 **Email:** [Sriishita5@gmail.com]
 
 ---
 
